@@ -1,6 +1,8 @@
 spring:
   application:
     name: felc-backend
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
   datasource:
     url: ${DB_URL}
     username: ${DB_USER}
